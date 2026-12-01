@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="sky7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="560" fill="url(#sky7)"/>
+  <rect x="0" y="440" width="800" height="120" fill="#090D16"/>
+  <rect x="120" y="95" width="560" height="345" rx="10" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="150" y="125" width="500" height="80" rx="4" fill="#38BDF8" fill-opacity="0.35"/>
+  <rect x="150" y="225" width="500" height="80" rx="4" fill="#38BDF8" fill-opacity="0.28"/>
+  <rect x="150" y="325" width="220" height="115" rx="4" fill="#F59E0B" fill-opacity="0.45"/>
+  <rect x="395" y="325" width="255" height="115" rx="4" fill="#38BDF8" fill-opacity="0.22"/>
+</svg>

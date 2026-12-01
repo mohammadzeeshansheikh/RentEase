@@ -1,0 +1,6 @@
+{
+  "name": "RentEase",
+  "description": "Find Your Space. Make It Home. Indian property rental management platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
